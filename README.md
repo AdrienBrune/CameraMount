@@ -3,7 +3,8 @@
 # 📷 DIY Zigbee Motorized Camera Mount
 
 <p align="center">
-  TODO : add image
+  <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/aabc4861-f5c4-4ec6-98e4-ed0eb2045779" />
+
 </p>
 
 *A custom 3D-printed, 180° pan motorized camera mount powered by an ESP32, running natively on Zigbee for seamless Home Assistant integration.*
