@@ -1,12 +1,12 @@
 <div align="center">
 
-# 📷 Zigbee Camera Privacy Mount
+# 📷 DIY Zigbee Motorized Camera Mount
 
 <p align="center">
   TODO : add image
 </p>
 
-*A motorized, privacy-first Zigbee camera mount integrated with Home Assistant via Zigbee2MQTT.*
+*A custom 3D-printed, 180° pan motorized camera mount powered by an ESP32, running natively on Zigbee for seamless Home Assistant integration.*
 
 ---
 
@@ -22,19 +22,17 @@
 
 ## 💡 Introduction
 
-**Zigbee Camera Privacy Mount** is a DIY motorized camera stand designed to guarantee physical privacy while integrating seamlessly into **Home Assistant** via **Zigbee2MQTT (Z2M)**.
+Welcome to the **DIY Zigbee Motorized Camera Mount** project! This device bridges custom hardware design and home automation by offering a smart, rotatable mount for your security or monitoring cameras. 
 
-Built around a **Seeed Studio XIAO ESP32-C6** and a **servo motor**, this device allows you to tilt/rotate your camera up to **180°**. Its core design focuses on guest privacy: pressing the dedicated **hardware button** immediately turns the camera to face the wall. While disabled via this physical mode, **no remote command from Home Assistant can tilt the camera back**—it must be manually reactivated using the button.
+Built around an **Seeed Studio XIAO ESP32-C6** microcontroller communicating via the **Zigbee** protocol, the mount integrates into **Home Assistant Z2M** with an external converter file provided in source code. This device requires no cloud services or complex bridges. Inside the sleek custom enclosure, a precision servomotor provides a **180° tilt and rotation range**, allowing you to adjust your camera's field of view directly from your dashboard or via automation routines.
 
 ---
 
 ## ✨ Key Features
 
-- **Hardware Privacy Lock (Physical Override):** A dedicated button disables the camera by rotating it to face the wall. When active, all remote tilt commands are strictly ignored until manually re-enabled on the device.
 - **180° Motorized Tilt:** Smooth servo control allowing the camera angle to be adjusted up to 180° directly from Home Assistant.
-- **Status Indicator LEDs:** 
-  - 1 × **Zigbee Status LED** (pairing / network connectivity state)
-  - 1 × **Privacy / Disable LED** (clearly indicates when the camera is locked facing the wall)
+- **Zigbee button** for zigbee factory reset operation
+- **Status Indicator LED** for zigbee operations (factory reset / data sending)
 - **Native Zigbee2MQTT (Z2M) Support:** Full integration with Z2M and Home Assistant via custom external converter definitions.
 
 ---
@@ -45,4 +43,4 @@ Built around a **Seeed Studio XIAO ESP32-C6** and a **servo motor**, this device
 - **Actuator:** Servo motor (up to 180° rotation range)
 - **Firmware Language:** C++
 - **Communication Protocol:** Zigbee
-- **Smart Home Platform:** Home Assistant via Zigbee2MQTT
+- **Smart Home Platform:** Home Assistant (Zigbee2MQTT)
